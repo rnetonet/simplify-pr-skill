@@ -1,0 +1,15 @@
+{
+  "name": "simplify-pr-agent-skill",
+  "version": "1.0.0",
+  "description": "An Agent Skill that simplifies a branch's changes before a pull request: removes duplication, unused code, noise comments and needless complexity while preserving behavior.",
+  "files": [
+    "skills/simplify-pr/"
+  ],
+  "keywords": [
+    "agent-skill",
+    "code-review",
+    "refactoring",
+    "pull-request",
+    "clean-code"
+  ]
+}
